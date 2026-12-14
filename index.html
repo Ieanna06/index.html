@@ -1,0 +1,349 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Letter for Vannah</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    padding: 55px 18px;
+    background:
+        radial-gradient(circle at 10% 15%, #ead6d0 0, transparent 30%),
+        radial-gradient(circle at 90% 85%, #e9d8ce 0, transparent 30%),
+        #f5eee7;
+    color: #51433e;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+/* Decorative background */
+body::before {
+    content: "✿";
+    position: fixed;
+    top: 25px;
+    left: 35px;
+    font-size: 90px;
+    color: rgba(153, 105, 102, 0.12);
+    pointer-events: none;
+}
+
+body::after {
+    content: "❀";
+    position: fixed;
+    bottom: 20px;
+    right: 35px;
+    font-size: 100px;
+    color: rgba(153, 105, 102, 0.12);
+    pointer-events: none;
+}
+
+/* Main letter */
+.letter {
+    max-width: 850px;
+    margin: auto;
+    padding: 65px 75px;
+    background: #fffaf5;
+    border: 1px solid #e8d7ce;
+    outline: 1px solid rgba(177, 135, 125, 0.35);
+    outline-offset: 9px;
+    box-shadow: 0 15px 50px rgba(93, 65, 57, 0.12);
+    position: relative;
+    animation: appear 1.2s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Header */
+.top-decoration {
+    text-align: center;
+    color: #a77b75;
+    font-size: 24px;
+    letter-spacing: 12px;
+    margin-bottom: 22px;
+}
+
+.to {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 13px;
+    letter-spacing: 5px;
+    color: #a47a72;
+    text-transform: uppercase;
+}
+
+.recipient {
+    text-align: center;
+    font-family: 'Great Vibes', cursive;
+    font-size: 66px;
+    color: #98645f;
+    margin: 10px 0 25px;
+}
+
+.divider {
+    width: 100px;
+    height: 1px;
+    background: #c69b91;
+    margin: 0 auto 35px;
+}
+
+/* Bible verse */
+.verse {
+    text-align: center;
+    padding: 25px 30px;
+    margin-bottom: 35px;
+    background: #f5eae4;
+    border-left: 3px solid #b9877e;
+    border-right: 3px solid #b9877e;
+}
+
+.verse h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: #94645d;
+    margin-bottom: 12px;
+}
+
+.verse p {
+    font-size: 23px;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+.verse span {
+    display: block;
+    margin-top: 12px;
+    font-size: 15px;
+    letter-spacing: 2px;
+    color: #a47a72;
+}
+
+/* Letter content */
+.content {
+    font-size: 20px;
+    line-height: 1.85;
+    text-align: justify;
+}
+
+.content p {
+    margin-bottom: 22px;
+}
+
+.greeting {
+    font-size: 22px;
+    margin-bottom: 20px !important;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-weight: 500;
+    color: #98645f;
+    margin-bottom: 10px;
+}
+
+.reminder {
+    margin: 35px 0;
+    padding-left: 20px;
+    border-left: 2px solid #d8b5aa;
+}
+
+.questions {
+    margin: 15px 0 25px 25px;
+    font-style: italic;
+    color: #936a65;
+}
+
+.questions p {
+    margin-bottom: 8px;
+}
+
+.highlight {
+    color: #98645f;
+    font-weight: 600;
+}
+
+/* Closing */
+.closing {
+    margin-top: 40px;
+    text-align: center;
+    font-style: italic;
+    font-size: 21px;
+    line-height: 1.8;
+    color: #85615b;
+}
+
+.signature {
+    margin-top: 35px;
+    text-align: right;
+}
+
+.signature .respectfully {
+    font-size: 17px;
+    font-style: italic;
+}
+
+.signature .name {
+    font-family: 'Great Vibes', cursive;
+    font-size: 43px;
+    color: #98645f;
+    margin-top: 5px;
+}
+
+.bottom-decoration {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 23px;
+    letter-spacing: 10px;
+    color: #b78b83;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    body {
+        padding: 25px 14px;
+    }
+
+    .letter {
+        padding: 40px 25px;
+    }
+
+    .recipient {
+        font-size: 53px;
+    }
+
+    .content {
+        font-size: 18px;
+        text-align: left;
+        line-height: 1.8;
+    }
+
+    .verse p {
+        font-size: 20px;
+    }
+
+    .closing {
+        font-size: 19px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="letter">
+
+    <div class="top-decoration">✿ ❀ ✿</div>
+
+    <div class="to">A Letter Written For</div>
+    <h1 class="recipient">Vannah</h1>
+
+    <div class="divider"></div>
+
+    <section class="verse">
+        <h2>Matthew 21:22</h2>
+        <p>"If you believe, you will receive whatever you ask for in prayer."</p>
+        <span>— MATTHEW 21:22 —</span>
+    </section>
+
+    <section class="content">
+
+        <p class="greeting">
+            Hiiii! I remember na itoo 'yung sinasabi mo kagabi na verse bukod don sa Jeremiah 29:11, so I'll use this for my message for today.
+        </p>
+
+        <p>
+            I know you're overthinking right now dahil sa BSU, sino ba namang hindi, di'ba? Kahit ako nga ay hindi makatulog kakaisip ng application ko. That's why I am writing you this message.
+        </p>
+
+        <p>
+            I know you're worried right now, and I know how exhausting it can be to wait for something without even having the slightest assurance sa kung anong mangyayari. Don nga sa na-receive na email ni Gab, nakakakaba. Dagdag pa rito, seeing the posts sa FB group about other applicants receiving their approval and email, examination schedules, and updates, lalo na 'yung mga hindi naka-exam kahapon dahil walang approval. I know you can't help but compare your situation with theirs, wondering kung kailan ka ba maa-approve.
+        </p>
+
+        <p>
+            Then eventually, these questions start running through your mind:
+        </p>
+
+        <div class="questions">
+            <p>"What if hindi umabot?"</p>
+            <p>"What if hindi ma-approve?"</p>
+            <p>"What if all this waiting leads to nothing?"</p>
+            <p>And many more pa.</p>
+        </div>
+
+        <p>
+            I know these questions can be overwhelming, especially when this is an opportunity you've been praying and working so hard for po. However, before you let these thoughts consume you, I want you to pause and breathe for a moment and remember a few things :).
+        </p>
+
+        <div class="reminder">
+            <h3 class="section-title">01. Delay doesn't mean denied.</h3>
+            <p>
+                A delayed response is not automatically rejection po. Syempre may mga process na pinagdadanan ang application natin, and baka nire-review pa lang ang application mo today, then approve na sa mga susunod na araw. Don't turn the absence of an update into a conclusion that hasn't officially been made. Hindi pa naman huli ang lahat, may ilang araw pa :).
+            </p>
+        </div>
+
+        <div class="reminder">
+            <h3 class="section-title">02. Someone else's good news doesn't mean you're running out of chances.</h3>
+            <p>
+                It's easy to compare your situation with those who have already received their approval, but hindi naman po tayo pare-pareho. Baka different timelines lang talaga. Their acceptance doesn't automatically mean na nahuhuli ka na po or na wala ka nang chance. You don't have to measure your progress based on how quickly other people receive their good news. Di'ba nga po may perfect timing naman for everything? I hope that your turn comes soon, too po, and when I say soon, I mean tomorrow/yesterday :).
+            </p>
+        </div>
+
+        <div class="reminder">
+            <h3 class="section-title">03. Keep praying, and trusting Him.</h3>
+            <p>
+                Pray and believe po, ibibigay 'yan, you just need to trust the process cause God is working on it. We just have to be patient and trust the process, even if we cannot see what's happening behind the scenes :).
+            </p>
+        </div>
+
+        <p>
+            Sabi nga sa verse, <span class="highlight">"If you believe, you will receive whatever you ask for in prayer."</span> Alam kong gets mo na po ang message niyan. I included this verse to remind you to keep bringing your worries and hopes to God, because you don't have to carry all these uncertainties on your own. :)
+        </p>
+
+        <p>
+            I know it's difficult po, especially when all we want is a clear and honest answer, pero for now, let's not let the waiting convince us that all our efforts have been for nothing. May pag-asa pa naman po, ma-approvee tayo :).
+        </p>
+
+        <p>
+            I won't tell you to stop worrying completely, because I know that's easier said than done. However, don't let the things you can't control take away the peace that comes from knowing you've already done your part, and entrusted the rest to God :).
+        </p>
+
+    </section>
+
+    <div class="closing">
+        May your faith be greater than your worries,<br>
+        and may your heart find peace in the plans<br>
+        God has prepared for you.<br>
+        Keep praying, and keep believing.
+    </div>
+
+    <div class="signature">
+        <p class="respectfully">Respectfully yours,</p>
+        <p class="name">Ieanna / Yanna</p>
+    </div>
+
+    <div class="bottom-decoration">♡ ✿ ♡</div>
+
+</main>
+
+</body>
+</html>
